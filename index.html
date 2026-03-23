@@ -11,7 +11,7 @@
     <section class="hero"></section>
 
     <section class="card">
-      <div class="logo-badge" aria-label="Logotipo">
+      <div class="logo-badge">
         <div class="logo-inner">SM</div>
       </div>
 
@@ -22,7 +22,7 @@
 
       <hr class="divider" />
 
-      <nav class="section-list" aria-label="Secciones del plano">
+      <nav class="section-list">
         <a class="section-item" href="#" data-name="Cubierta">
           <span class="section-left">
             <span class="section-icon">✦</span>
@@ -55,11 +55,29 @@
           <span class="section-arrow">→</span>
         </a>
       </nav>
+
+      <!-- GENERADOR QR -->
+      <div class="qr-generator">
+        <h3>Generar QR</h3>
+
+        <input 
+          type="text" 
+          id="qrInput" 
+          placeholder="Pega aquí el link (SharePoint, etc)"
+        />
+
+        <button onclick="generarQR()">Generar QR</button>
+
+        <div id="qrResult"></div>
+      </div>
+
     </section>
   </main>
 
-  <div class="toast" id="toast" aria-live="polite"></div>
+  <div class="toast" id="toast"></div>
 
+  <!-- LIBRERÍA QR -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
